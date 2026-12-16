@@ -13,7 +13,7 @@ Concentrates on storage protection and improvement through modular storage crate
 
 ## Other Hobbies
 
-* ▶️ [YouTube Channel](https://www.youtube.com/@thecriticalpickle)
+* 🔴 [YouTube Channel](https://www.youtube.com/@thecriticalpickle)
 * 🎬 [Twitch Channel](https://www.twitch.tv/criticalpickled)
 
 ## Contact Info
