@@ -1,16 +1,22 @@
-## Hi there 👋
+🥒 Hey! I'm a game modder, YouTuber, and streamer who enjoys tech, gaming, and the occasional rant. My GitHub will mainly include mods for games but may have other side projects as well.
 
-<!--
-**CriticalPickle/CriticalPickle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Projects
 
-Here are some ideas to get you started:
+### Minecraft Mods
+#### 🤖 [Blocklets](https://github.com/CriticalPickle/blocklets)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Focuses on speeding up repetitive parts of the game by providing little helper companions.
+
+#### 📦 [Critical Crates](https://github.com/CriticalPickle/critical-crates)
+
+Concentrates on storage protection and improvement through modular storage crates.
+
+## Other Hobbies
+
+* [YouTube Channel](https://www.youtube.com/@thecriticalpickle)
+* [Twitch Channel](https://www.twitch.tv/criticalpickled)
+
+## Contact Info
+
+* 🎮 [Discord Server](https://discord.gg/BJJt3tfm5Z)
+* 📧 criticalpicklebiz@gmail.com
